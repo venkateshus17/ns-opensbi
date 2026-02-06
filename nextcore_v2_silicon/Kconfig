@@ -1,0 +1,6 @@
+config PLATFORM_NEXTSILICON_NEXTCORE_FPGA
+	bool
+	select SERIAL_UART8250
+	select IRQCHIP_PLIC
+	select TIMER_MTIMER
+	default y
